@@ -1,0 +1,18 @@
+server:
+  port: 8084
+  address: 127.0.0.1
+  max-http-header-size: 4048576
+  tomcat:
+    max-http-post-size: 20MB #请求参数长度
+#  ???
+spring:
+  datasource:
+    url: jdbc:mysql://localhost:3306/yunqi?serverTimezone=UTC
+    username: root
+    password: 123456
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  servlet:
+    multipart:
+      enabled: true
+      max-file-size: 1000MB #单个文件的最大上限
+      max-request-size: 1000MB #单个请求的文件总大小上限
